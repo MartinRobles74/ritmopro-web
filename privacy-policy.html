@@ -42,7 +42,7 @@
       RitmoPro funciona de manera local en tu teléfono. Tus entrenamientos, recorridos GPS, tiempos,
       esfuerzo percibido (RPE) y lecturas de frecuencia cardíaca se guardan exclusivamente en la base de datos
       interna de tu dispositivo. <strong>No tenemos servidores propios ni vendemos, alquilamos ni compartimos tu perfil personal.</strong>
-      Solo se realizan consultas técnicas puntuales a servicios externos de mapas y clima descritos más abajo.
+      Solo se realizan consultas técnicas puntuales a servicios externos de mapas, clima y elevación descritos más abajo.
     </p>
 
     <h2>2. Permisos y accesos que solicita la aplicación</h2>
@@ -53,7 +53,7 @@
       <li><strong>Cámara y galería de fotos (opcional):</strong> si elegís la opción <em>Foto / Selfie</em> en el editor para compartir un video animado, podés sacar una foto con la cámara del sistema o elegir una de tu galería. La detección de rostros para sugerir la posición de los datos y el renderizado del video se realizan 100% en tu dispositivo; ninguna imagen se sube a servidores.</li>
     </ul>
 
-    <h2>3. Servicios de terceros (mapas y clima)</h2>
+    <h2>3. Servicios de terceros (mapas, clima y elevación)</h2>
     <ul>
       <li>
         <strong>Mapas (OpenStreetMap):</strong> para mostrar el plano de calles en el mapa en vivo y en el video animado para compartir, la aplicación descarga mosaicos desde los servidores de <strong>OpenStreetMap</strong>
@@ -61,9 +61,9 @@
         No se envía ningún identificador personal de usuario en estas solicitudes.
       </li>
       <li>
-        <strong>Clima (Open-Meteo):</strong> si tenés conexión a internet, al iniciar una actividad (o al abrir el detalle de una actividad guardada sin clima) se envía únicamente una <strong>coordenada aproximada redondeada (~1 km)</strong> a
+        <strong>Clima y elevación del terreno (Open-Meteo):</strong> si tenés conexión a internet, al iniciar una actividad (o al abrir el detalle de una actividad guardada sin clima) se envía únicamente una <strong>coordenada aproximada redondeada (~1 km)</strong> a
         <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo</a>
-        para mostrar temperatura, humedad, viento y sensación térmica. No se envían nombres, correos ni identificadores de dispositivo.
+        para mostrar temperatura, humedad, viento y sensación térmica. Asimismo, al finalizar una actividad con conexión (o al abrir una actividad grabada sin conexión), se consulta de forma anónima la elevación del terreno de puntos muestreados del recorrido (sin nombres, correos ni identificadores de dispositivo) para mejorar la precisión del perfil de altitud.
       </li>
     </ul>
 
